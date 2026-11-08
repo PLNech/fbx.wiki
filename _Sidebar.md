@@ -1,0 +1,20 @@
+**fbx, une CLI pour ta Freebox**
+
+- [[Home]]
+
+- [[accounts]]
+- [[airmedia]]
+- [[auth]]
+- [[connection]]
+- [[contacts]]
+- [[core]]
+- [[downloads]]
+- [[fs]]
+- [[fw]]
+- [[lan]]
+- [[phone]]
+- [[storage]]
+- [[system]]
+- [[tv]]
+- [[vpn]]
+- [[wifi]]
